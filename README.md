@@ -1,6 +1,8 @@
 # SAIACO-UGV-Repro
 
-## v0.2.0 — Reproduction audit and paired ablations / 复现审计与配对消融
+Independent reproduction of a simulated-annealing ant-colony path-planning method, with paired ablations and grid-map experiments. / 模拟退火蚁群路径规划算法复现与消融实验。
+
+## v0.2.0 — Paired ablations / 配对消融
 
 **Research status / 研究状态:** The algorithm is implemented, but **strict numerical reproduction of the paper has not been achieved**. The figures do not disclose exact obstacle matrices, original endpoints or complete hyperparameters; claims are confined to independently digitized experimental maps. Six additional paper-figure maze *occupancy patterns* have been digitized, but their start and goal are **assumed experimental probes**.
 
